@@ -1,0 +1,17 @@
+# 今日头条 App 专项广告域名补充规则（Quantumult X）
+# 用途：补充通用广告订阅未覆盖的部分今日头条相关广告/追踪域名
+# 上游参考：fmz200/wool_scripts 的 JinRongToutiao.snippet（2026-11-11）
+# 说明：本文件仅包含域名拦截规则，不依赖 MITM；与墨鱼/Cats-Team 通用规则已知重复项已尽量去重
+# 注意：Quantumult X 的域名规则为全局生效，并非只针对今日头条 App；其他 App 也可能受到影响
+
+host-suffix, clk.gentags.net, reject
+host-suffix, dm.pstatp.com, reject
+host-suffix, dm.bytedance.com, reject
+host-suffix, adshare.toutiao.com, reject
+host-suffix, s1.pstatp.com, reject
+host-suffix, s2.pstatp.com, reject
+host-suffix, s3.pstatp.com, reject
+host-suffix, a3.pstatp.com, reject
+host-suffix, a3.bytecdn.cn, reject
+host-suffix, dm.toutiao.com, reject
+host-suffix, track.toutiao.com, reject
