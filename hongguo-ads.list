@@ -1,0 +1,41 @@
+# 红果短剧去广告规则（Quantumult X）
+# 版本：保守版；仅拦截广告 SDK、广告投放配置及广告素材域名
+# 注意：Quantumult X 的 HOST 规则按域名全局生效，不限定红果 App。
+# 同一域名被其他 App 使用时也会被拦截；如出现登录、播放或加载异常，请先停用本订阅排查。
+# 本规则不使用 MITM、证书、重写或脚本，也不保证清除所有广告。
+# 域名参考公开社区规则整理；未经当前红果版本逐包抓包验证。
+
+# 穿山甲 / Pangle 广告 SDK
+host-suffix, pangolin-sdk-toutiao.com, reject
+host-suffix, pangolin-sdk-toutiao-b.com, reject
+host-suffix, pglstatp-toutiao.com, reject
+host, api-access.pangolin-sdk-toutiao.com, reject
+host, api-access.pangolin-sdk-toutiao1.com, reject
+host, log-api.pangolin-sdk-toutiao.com, reject
+
+# 字节广告投放与配置接口
+host-suffix, ads3-normal.zijieapi.com, reject
+host-suffix, ads5-normal.zijieapi.com, reject
+
+# 字节广告配置接口 -lf 变体
+host, ads0-normal-lf.zijieapi.com, reject
+host, ads1-normal-lf.zijieapi.com, reject
+host, ads2-normal-lf.zijieapi.com, reject
+host, ads3-normal-lf.zijieapi.com, reject
+host, ads4-normal-lf.zijieapi.com, reject
+host, ads5-normal-lf.zijieapi.com, reject
+
+# 广告素材域名（动态编号）
+host-keyword, ad-sign.byteimg, reject
+host-keyword, flow-imagex-sign.byteimg, reject
+
+# 字节广告配置接口 -lq 变体
+host, ads0-normal-lq.zijieapi.com, reject
+host, ads1-normal-lq.zijieapi.com, reject
+host, ads2-normal-lq.zijieapi.com, reject
+host, ads3-normal-lq.zijieapi.com, reject
+host, ads4-normal-lq.zijieapi.com, reject
+host, ads5-normal-lq.zijieapi.com, reject
+
+# 有意不加入 i.snssdk.com / is.snssdk.com / mcs.snssdk.com 等通用 SDK 域名，
+# 以降低误伤登录、内容加载等非广告功能的概率。
