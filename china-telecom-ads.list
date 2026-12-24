@@ -1,0 +1,27 @@
+# 中国电信营业厅 App 去广告规则（Quantumult X）
+# 类型：HOST 域名拦截规则（.list）
+# 策略：reject
+#
+# 重要说明：
+# 1. 当前未取得你的中国电信营业厅 App 抓包日志，不能确认其专属广告接口。
+# 2. 本文件仅拦截常见第三方广告 SDK / 广告投放域名，不代表已验证覆盖该 App 全部广告。
+# 3. HOST 规则全局生效，不限定中国电信营业厅；其他 App 使用相同广告 SDK 时也会受影响。
+# 4. 未加入 cloud.189.cn、api.cloud.189.cn、189.cn 等业务域名，避免误伤天翼云盘、登录及电信业务。
+# 5. 不需要 MITM、证书或 JS 重写。若出现登录、充值、查询账单、办理业务或页面加载异常，请先停用本规则。
+
+# 穿山甲 / Pangle 广告 SDK
+host-suffix, pangolin-sdk-toutiao.com, reject
+host-suffix, pangolin-sdk-toutiao-b.com, reject
+host-suffix, pglstatp-toutiao.com, reject
+host-suffix, pangle.io, reject
+
+# 腾讯优量汇 / 广点通广告
+host-suffix, gdt.qq.com, reject
+host-suffix, gdtimg.com, reject
+host-suffix, pgdt.gtimg.cn, reject
+host-suffix, ad.qq.com, reject
+
+# 快手广告联盟
+host-suffix, kuaishouzt.com, reject
+host-suffix, kwaiad.com, reject
+host-suffix, adkwai.com, reject
