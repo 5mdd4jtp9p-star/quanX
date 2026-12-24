@@ -1,0 +1,33 @@
+# 中国电信营业厅（蓝色图标）去广告规则
+# Quantumult X / HOST 规则
+# 策略：reject
+#
+# 使用说明：
+# 1. 本规则依据用户提供的启动日志整理；appgoadhd.189.cn 是优先验证的候选广告域名，
+#    但仅凭连接日志无法百分之百确认它只承载广告。
+# 2. 第三方广告 SDK 域名为通用拦截项，可能同时影响其他使用相同 SDK 的 App。
+# 3. 不拦截 189.cn 全域名，不拦截 appupdates.189.cn、cloud.189.cn、
+#    api.cloud.189.cn、cgi.connect.qq.com、api.map.baidu.com，尽量避免误伤更新、
+#    登录、天翼云盘、地图及电信业务功能。
+# 4. 本规则不需要 MITM、证书或 JS 重写。
+# 5. 如出现启动、登录、充值、账单、业务办理异常，请先停用本规则。
+
+# 中国电信营业厅日志中的候选广告域名（精确匹配）
+host, appgoadhd.189.cn, reject
+
+# 穿山甲 / Pangle（第三方广告 SDK）
+host-suffix, pangolin-sdk-toutiao.com, reject
+host-suffix, pangolin-sdk-toutiao-b.com, reject
+host-suffix, pglstatp-toutiao.com, reject
+host-suffix, pangle.io, reject
+
+# 腾讯广告 / 优量汇（第三方广告 SDK）
+host-suffix, gdt.qq.com, reject
+host-suffix, gdtimg.com, reject
+host-suffix, pgdt.gtimg.cn, reject
+host-suffix, ad.qq.com, reject
+
+# 快手广告联盟（第三方广告 SDK）
+host-suffix, kuaishouzt.com, reject
+host-suffix, kwaiad.com, reject
+host-suffix, adkwai.com, reject
